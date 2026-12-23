@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="LOGO.jpg" alt="Zaoti" width="180">
+  <img src="assets/LOGO.jpg" alt="Zaoti" width="10%">
 </p>
 
 # Zaoti 澡替
@@ -13,6 +13,11 @@
 
 ## 预览
 
+<p align="center">
+  <img src="assets/screenshots/主页.png" alt="主页" width="240">
+  <img src="assets/screenshots/用水.png" alt="用水" width="240">
+  <img src="assets/screenshots/账单.png" alt="账单" width="240">
+</p>
 
 ## 新功能许愿
 
